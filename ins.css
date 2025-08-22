@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+  background: #fafafa;
+  margin: 0;
+  padding: 0;
+  font-family:  "Segoe UI", "Roboto", sans-serif, Helvetica, Arial, sans-serif;
+  font-size: small;
+  font-weight: lighter;
+}
+.medium-image{
+  width: 80%; /* ya jitna chhota karna ho */
+  height: auto;
+  display: block;
+ 
+}
+
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.left {
+  margin-right: 20px;
+}
+
+.right {
+  /* Removed background, border, and border-radius to remove the box */
+  padding: 30px 40px;
+  text-align: center;
+  min-width: 320px;
+}
+
+.logo {
+  font-family: 'grand Hotel';
+  font-size: 50px;
+  font-style: inherit;
+  font-weight: normal;
+  font-style: italic;
+  margin-bottom: 20px;
+
+}
+
+input[type="text"], input[type="password"] {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #dbdbdb;
+  border-radius: 0px;
+  font-size: 12px;
+}
+
+button {
+  width: 97%;
+  background: #53BDEB;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 13px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.or {
+  margin: 10px 0;
+  color: #888;
+}
+
+.center-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fb-login {
+  color: #1877F2;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.forgot {
+  color:rgb(0 54 106);
+  text-decoration: none;
+  font-size: 12px;
+  margin-top: 15px;
+  font-weight: normal;
+}
+
+.signup {
+  margin-top: 18px;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.signup a {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: normal;
+  margin-left: 4px;
+  margin-top: 20px;
+  font-size: 12px;
+}
